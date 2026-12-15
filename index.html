@@ -4,24 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jasa Angkut Roda Tiga Raharjo Solo - Amanah & Murah</title>
+    <meta name="description" content="Jasa angkut barang motor roda tiga area Solo Raya (Solo, Boyolali, Sukoharjo, Karanganyar). Spesialis pindahan kos, antar mebel, stok dagangan, dan masuk gang sempit. Amanah & harga bersahabat.">
+    <meta name="keywords" content="jasa angkut solo, jasa angkut roda tiga solo, pindahan kos solo, jasa angkut boyolali, angkut barang solo raya, raharjo solo">
+    <meta name="robots" content="index, follow">
+
+    <!-- Favicon (Logo di Tab Browser) -->
+    <link rel="icon" type="image/png" href="img/logo.png">
+
+    <!-- Open Graph (Preview saat link dibagikan ke WhatsApp / Facebook) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jasa Angkut Roda Tiga Raharjo Solo - Amanah & Murah">
+    <meta property="og:description" content="Solusi angkut barang profesional area Solo Raya. Cepat, amanah, dan berpengalaman masuk gang sempit.">
+    <!-- Ganti URL domain di bawah dengan URL Vercel kamu setelah deploy -->
+    <meta property="og:image" content="https://namadomainmu.vercel.app/img/logo.png">
+
+    <!-- Schema Markup SEO Lokal (Google Business) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MovingCompany",
+      "name": "Jasa Angkut Roda Tiga Raharjo Solo",
+      "image": "https://namadomainmu.vercel.app/img/logo.png",
+      "telephone": "+6285728508032",
+      "priceRange": "Rp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Beran, RT.04/RW.01, Kismoyoso, Kec. Ngemplak",
+        "addressLocality": "Boyolali",
+        "addressRegion": "Jawa Tengah",
+        "addressCountry": "ID"
+      },
+      "areaServed": ["Surakarta", "Solo", "Boyolali", "Sukoharjo", "Karanganyar", "Solo Raya"],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "06:00",
+        "closes": "21:00"
+      }
+    }
+    </script>
+
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
 
-    <nav class="navbar" data-aos="fade-down" data-aos-duration="1000">
+    <!-- Navbar -->
+    <nav class="navbar">
         <div class="container nav-container">
-            <div class="logo">
-                <img src="img/logo.png" alt="Logo Roda Tiga" onerror="this.src='https://via.placeholder.com/50x50?text=RT'">
+            <a href="#beranda" class="logo">
+                <img src="img/logo.png" alt="Logo Jasa Angkut Roda Tiga Raharjo Solo">
                 <div class="logo-text">
                     <span class="brand-name">Raharjo Solo</span>
                     <span class="brand-tagline">Jasa Angkut Roda Tiga</span>
                 </div>
-            </div>
+            </a>
 
-            <div class="hamburger" id="hamburger">
+            <div class="hamburger" id="hamburger" aria-label="Buka Menu">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -30,53 +71,146 @@
             <ul class="nav-links" id="nav-links">
                 <li><a href="#beranda">Beranda</a></li>
                 <li><a href="#layanan">Layanan</a></li>
+                <li><a href="#pesan">Cek Tarif</a></li>
+                <li><a href="#faq">FAQ</a></li>
                 <li><a href="#lokasi">Lokasi</a></li>
-                <li><a href="https://wa.me/6285728508032?text=Halo%20Jasa%20Angkut%20Roda%20Tiga%20Raharjo%20Solo,%20saya%20ingin%20tanya%20tarif%20jasa%20angkut" class="btn-nav">Chat Sekarang</a></li>
+                <li>
+                    <a href="https://wa.me/6285728508032?text=Halo%20Jasa%20Angkut%20Roda%20Tiga%20Raharjo%20Solo,%20saya%20ingin%20tanya%20tarif%20jasa%20angkut" 
+                       class="btn-nav" target="_blank" rel="noopener noreferrer">
+                        Chat Sekarang
+                    </a>
+                </li>
             </ul>
         </div>
     </nav>
 
+    <!-- Hero Section -->
     <header class="hero" id="beranda">
-        <div class="container">
-            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
-                <span class="badge" data-aos="fade-down">Pilihan Utama Warga Solo</span>
-                <h1><span id="typing" class="highlight"></span></h1>
-                <p>Solusi angkut barang profesional area Solo Raya. Cepat, tepat, dan berpengalaman masuk gang sempit dengan armada roda tiga terbaik.</p>
+        <div class="container hero-grid">
+            <div class="hero-content" data-aos="fade-up">
+                <span class="badge">Pilihan Utama Warga Solo Raya • Sejak 2019</span>
+                <h1>
+                    Jasa Angkut Roda Tiga Solo — <br>
+                    <span id="typing" class="highlight"></span>
+                </h1>
+                <p>Solusi angkut barang profesional area Solo Raya. Cepat, amanah, tarif bersahabat, dan berpengalaman masuk gang sempit dengan armada bak luas.</p>
                 <div class="hero-btns">
-                    <a href="https://wa.me/6285728508032?text=Halo%20Jasa%20Angkut%20Roda%20Tiga%20Raharjo%20Solo,%20saya%20ingin%20tanya%20tarif%20jasa%20angkut" class="btn-primary">
-                        <i class="fab fa-whatsapp"></i> Pesan Sekarang
+                    <a href="#pesan" class="btn-primary">
+                        <i class="fas fa-calculator"></i> Cek Tarif & Pesan
+                    </a>
+                    <a href="https://wa.me/6285728508032?text=Halo%20Jasa%20Angkut%20Roda%20Tiga%20Raharjo%20Solo,%20saya%20ingin%20tanya%20tarif%20jasa%20angkut" 
+                       class="btn-outline" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i> Chat Langsung
                     </a>
                 </div>
+            </div>
+
+            <div class="hero-visual" data-aos="zoom-in">
+                <img src="img/logo.png" alt="Ilustrasi Jasa Angkut Roda Tiga Raharjo Solo">
             </div>
         </div>
     </header>
 
+    <!-- Services Section -->
     <section class="services" id="layanan">
         <div class="container">
             <div class="section-title" data-aos="fade-up">
                 <h2>Layanan Unggulan</h2>
-                <p>Kami melayani berbagai kebutuhan pengangkutan barang Anda</p>
+                <p>Kami melayani berbagai kebutuhan pengangkutan barang Anda di Solo Raya</p>
             </div>
             <div class="service-grid">
-                <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
                     <div class="icon-box"><i class="fas fa-home"></i></div>
                     <h3>Pindahan Kos</h3>
-                    <p>Pindahan lebih praktis, hemat tenaga, dan harga sangat bersahabat bagi mahasiswa.</p>
+                    <p>Pindahan kasur, lemari, meja belajar, dan perlengkapan kos lebih praktis, hemat tenaga, serta harga ramah mahasiswa.</p>
                 </div>
-                <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
                     <div class="icon-box"><i class="fas fa-boxes"></i></div>
-                    <h3>Antar Barang</h3>
-                    <p>Kirim paket besar, belanjaan pasar, atau mebel di wilayah Solo dan sekitarnya.</p>
+                    <h3>Antar Barang & Mebel</h3>
+                    <p>Kirim paket besar, elektronik, kulkas, mesin cuci, belanjaan pasar, atau mebel di wilayah Solo dan sekitarnya.</p>
                 </div>
-                <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
                     <div class="icon-box"><i class="fas fa-store"></i></div>
                     <h3>Stok Dagangan</h3>
-                    <p>Layanan rutin kirim stok ke toko atau pasar dengan jadwal yang fleksibel.</p>
+                    <p>Layanan rutin kirim stok barang ke toko, warung, atau pasar dengan jadwal pengangkutan yang fleksibel.</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Form Cek Tarif / Order Cepat via WhatsApp -->
+    <section class="order-section" id="pesan">
+        <div class="container">
+            <div class="order-box" data-aos="fade-up">
+                <div class="section-title" style="margin-bottom: 35px;">
+                    <h2>Cek Tarif & Pesan Cepat</h2>
+                    <p>Isi detail singkat di bawah ini, lalu langsung terhubung ke WhatsApp kami untuk estimasi harga</p>
+                </div>
+
+                <form id="waOrderForm" class="order-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="jemput"><i class="fas fa-map-pin"></i> Lokasi Jemput</label>
+                            <input type="text" id="jemput" placeholder="Contoh: Kos dekat UMS / Pabelan" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="tujuan"><i class="fas fa-flag-checkered"></i> Lokasi Tujuan</label>
+                            <input type="text" id="tujuan" placeholder="Contoh: Jebres / UNS Solo" required>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="barang"><i class="fas fa-box-open"></i> Barang yang Diangkut</label>
+                            <input type="text" id="barang" placeholder="Contoh: Kasur, 1 lemari plastik, 3 kardus" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="tenaga"><i class="fas fa-hands-helping"></i> Butuh Bantuan Angkat?</label>
+                            <select id="tenaga">
+                                <option value="Ya, butuh bantuan angkat">Ya, butuh bantuan angkat</option>
+                                <option value="Tidak, angkut sendiri (sewa armada + sopir saja)">Tidak, angkut sendiri (armada + sopir)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-submit">
+                        <i class="fab fa-whatsapp"></i> Kirim Detail & Tanya Tarif di WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Pertanyaan Umum (FAQ)</h2>
+                <p>Informasi yang paling sering ditanyakan pelanggan kami</p>
+            </div>
+
+            <div class="faq-list" data-aos="fade-up">
+                <details class="faq-item">
+                    <summary>Apakah armada bisa masuk gang sempit di area kos/perkampungan?</summary>
+                    <p>Bisa. Keunggulan utama motor roda tiga kami adalah bodinya yang ringkas sehingga mudah masuk gang sempit yang tidak bisa dilalui mobil pick-up.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Bagaimana cara penentuan tarif jasa angkut?</summary>
+                    <p>Tarif dihitung secara transparan berdasarkan jarak tempuh (lokasi jemput ke tujuan), volume barang, serta apakah membutuhkan bantuan tenaga angkat. Silakan isi form di atas untuk estimasi gratis.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Area mana saja yang dilayani oleh Raharjo Solo?</summary>
+                    <p>Kami melayani seluruh wilayah Solo Raya meliputi Kota Surakarta (Solo), Boyolali (Ngemplak, Colomadu, Kartasura), Sukoharjo, Karanganyar, dan sekitarnya.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Apakah tersedia pengaman jika cuaca hujan?</summary>
+                    <p>Ya, kami menyediakan tali pengikat yang kuat dan terpal pelindung agar barang Anda tetap aman selama perjalanan.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info & Lokasi Section -->
     <section class="info-section" id="lokasi">
         <div class="container">
             <div class="info-grid">
@@ -102,7 +236,7 @@
                             <i class="fas fa-check-circle"></i>
                             <div>
                                 <h4>Unit Armada</h4>
-                                <p>Motor Roda Tiga dengan Bak Terbuka Luas</p>
+                                <p>Motor Roda Tiga dengan Bak Terbuka Luas & Terpal Pengaman</p>
                             </div>
                         </div>
                     </div>
@@ -110,19 +244,23 @@
                 
                 <div class="map-container" data-aos="fade-left">
                     <iframe 
+                        title="Lokasi Jasa Angkut Roda Tiga Raharjo Solo"
                         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1813.6635333769993!2d110.7853503047578!3d-7.506203809695206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a1300015fcd5f%3A0x4c1f948e507ab355!2sJasa%20Angkut%20Roda%20Tiga%20Raharjo%20Solo!5e0!3m2!1sid!2sid!4v1778459740709!5m2!1sid!2sid"
-                        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+                        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
                     </iframe>
                 </div>
             </div>
         </div>
     </section>
 
-    <a href="https://wa.me/6285728508032?text=Halo%20Jasa%20Angkut%20Roda%20Tiga%20Raharjo%20Solo,%20saya%20ingin%20tanya%20tarif%20jasa%20angkut" class="whatsapp-float" target="_blank">
+    <!-- Tombol WA Melayang -->
+    <a href="https://wa.me/6285728508032?text=Halo%20Jasa%20Angkut%20Roda%20Tiga%20Raharjo%20Solo,%20saya%20ingin%20tanya%20tarif%20jasa%20angkut" 
+       class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Hubungi via WhatsApp">
         <i class="fab fa-whatsapp"></i>
         <span>Hubungi</span>
     </a>
 
+    <!-- Footer -->
     <footer>
         <div class="container">
             <p>© 2026 Jasa Angkut Roda Tiga Raharjo Solo. Berdiri Sejak 2019.</p>
@@ -132,20 +270,19 @@
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
     <script>
-        // AOS Init
+        // AOS Init (once: true agar tidak menghilang saat scroll balik ke atas)
         AOS.init({ 
-            once: false,
-            mirror: true,
-            offset: 120,
-            duration: 800
+            once: true,
+            offset: 100,
+            duration: 700
         });
 
-        // Typing Animation Init
-        var typed = new Typed('#typing', {
-            strings: ['Angkut Barang Tanpa Ribet dengan Jasa Angkut Roda Tiga Raharjo Solo'],
-            typeSpeed: 50,
-            backSpeed: 30,
-            backDelay: 3000,
+        // Typing Animation Init (kata kunci pendek agar rapi & SEO friendly)
+        new Typed('#typing', {
+            strings: ['Pindahan Kos', 'Angkut Mebel', 'Kirim Stok Toko', 'Masuk Gang Sempit'],
+            typeSpeed: 60,
+            backSpeed: 40,
+            backDelay: 2000,
             loop: true,
             showCursor: true,
             cursorChar: '|'
@@ -160,12 +297,29 @@
             navLinks.classList.toggle('active');
         });
 
-        // Close menu when link is clicked
         document.querySelectorAll('.nav-links a').forEach(link => {
             link.addEventListener('click', () => {
                 hamburger.classList.remove('active');
                 navLinks.classList.remove('active');
             });
+        });
+
+        // Form Order Cepat ke WhatsApp
+        document.getElementById('waOrderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const jemput = document.getElementById('jemput').value.trim();
+            const tujuan = document.getElementById('tujuan').value.trim();
+            const barang = document.getElementById('barang').value.trim();
+            const tenaga = document.getElementById('tenaga').value;
+
+            const pesan = `Halo Jasa Angkut Roda Tiga Raharjo Solo, saya ingin cek tarif jasa angkut:%0A%0A` +
+                          `• *Lokasi Jemput:* ${encodeURIComponent(jemput)}%0A` +
+                          `• *Lokasi Tujuan:* ${encodeURIComponent(tujuan)}%0A` +
+                          `• *Barang:* ${encodeURIComponent(barang)}%0A` +
+                          `• *Tenaga Angkat:* ${encodeURIComponent(tenaga)}%0A%0A` +
+                          `Mohon info estimasi biayanya, terima kasih.`;
+
+            window.open(`https://wa.me/6285728508032?text=${pesan}`, '_blank', 'noopener,noreferrer');
         });
     </script>
 </body>
